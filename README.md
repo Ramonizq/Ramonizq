@@ -53,5 +53,5 @@ I enjoy turning hard problems into efficient, well-tested code.
 </picture>
 
 <div align="center">
-  <sub>Metrics include private repositories · refreshed daily by GitHub Actions · last update <!--UPDATED:START-->30 Nov 2026<!--UPDATED:END--></sub>
+  <sub>Metrics include private repositories · refreshed daily by GitHub Actions · last update <!--UPDATED:START-->01 Dec 2026<!--UPDATED:END--></sub>
 </div>
